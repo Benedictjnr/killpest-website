@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kill-Pest Services | Our Services</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="index.html" class="logo-link">
+            <img src="images/killpest logo.png.jpeg" alt="Kill-Pest Services Logo" class="logo-image">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Services</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <a href="shop.html" class="nav-button">
+            Enquiry Cart (<span id="cart-count">0</span>)
+        </a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="shop-heading">
+        <p>OUR SERVICE COLLECTION</p>
+        <h1>Our Services</h1>
+        <p>
+            Discover professional pest control and public health
+            solutions from Kill-Pest Services Limited.
+        </p>
+    </section>
+
+    <section class="shop-content" id="services">
+
+        <div class="shop-toolbar">
+            <input type="text" id="search-input" placeholder="Search for a service...">
+
+            <select id="sort-select">
+                <option value="default">Sort Services</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </div>
+
+        <div class="shop-layout">
+
+            <aside class="category-sidebar">
+                <h3>Categories</h3>
+                <button class="category-button active" data-category="All">All Services</button>
+                <button class="category-button" data-category="Spraying">Spraying</button>
+                <button class="category-button" data-category="Fumigation">Fumigation</button>
+                <button class="category-button" data-category="Training">Training</button>
+                <button class="category-button" data-category="Education">Education</button>
+                <button class="category-button" data-category="Data">Data</button>
+            </aside>
+
+            <div class="product-grid" id="product-grid"></div>
+
+        </div>
+
+        <div class="enquiry-cart" id="enquiry-cart">
+            <h2>Your Enquiry Cart</h2>
+
+            <div id="cart-items">
+                <p>Your enquiry cart is empty.</p>
+            </div>
+
+            <p id="cart-total">0 selected services</p>
+
+            <button class="service-button" id="submit-enquiry">
+                Submit Service Enquiry
+            </button>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div>
+            <h2>KILL-PEST SERVICES</h2>
+            <p>Protecting Homes. Protecting Lives.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Our Services</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Kill-Pest Services Limited. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>
